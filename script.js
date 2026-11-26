@@ -76,6 +76,7 @@ function validateStep(stepNumber) {
     return isValid;
 }
 
+
 // Отправка формы и обработка результатов
 function submitForm() {
         // Сбор данных для аналитики
@@ -85,7 +86,7 @@ function submitForm() {
         budget: document.getElementById('budget').value,
         timestamp: new Date().toISOString()
     };
-    
+
     // Отправка в Google Analytics (пример)
     if (typeof gtag !== 'undefined') {
         gtag('event', 'form_submit', analyticsData);
@@ -114,6 +115,7 @@ function submitForm() {
     }, 3000);
 }
 
+
 // Имитация ответа от ИИ (замените на реальный вызов API)
 function simulateAIResponse(formData) {
     // Скрываем индикатор загрузки
@@ -138,6 +140,7 @@ function simulateAIResponse(formData) {
         giftsContainer.appendChild(giftCard);
     });
 }
+
 
 // Генерация тестовых данных (замените на реальный вызов API)
 function generateMockGifts(formData) {
@@ -328,4 +331,3 @@ function generateMockGifts(formData) {
     // Возвращаем 5 самых релевантных подарков
     return suitableGifts.slice(0, 6);
 }
-
