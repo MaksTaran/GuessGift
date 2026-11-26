@@ -1,12 +1,13 @@
 User-agent: *
-Allow: /
 Disallow: /admin/
 Disallow: /private/
 
-Sitemap: https://practic1.onrender.com/sitemap.xml
-
 User-agent: Googlebot
-Allow: /
+Disallow: /admin/
+Disallow: /private/
 
 User-agent: Yandex
-Allow: /
+Disallow: /admin/
+Disallow: /private/
+
+Sitemap: https://guessgift.onrender.com/sitemap.xml
